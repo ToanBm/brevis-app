@@ -1,0 +1,24 @@
+{
+  "name": "brevis-reputation-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for Brevis Reputation Score",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:mock": "hardhat run scripts/test-mock.js --network hardhat",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "deploy:local": "hardhat run scripts/deploy.js --network hardhat",
+    "deploy:mock": "hardhat run scripts/deploy-with-mock.js --network hardhat",
+    "node": "hardhat node",
+    "verify": "hardhat verify --network sepolia",
+    "check": "hardhat run scripts/check-setup.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^17.2.3"
+  }
+}

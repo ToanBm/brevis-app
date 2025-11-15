@@ -1,0 +1,59 @@
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+
+# Dependencies
+vendor/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build
+bin/
+dist/
+build/
+
+# Brevis circuit artifacts
+circuit/get-circuit-id
+circuit/compile
+circuit/reputation/compiledCircuit
+circuit/reputation/pk
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+
+# Keys and secrets
+keys/
+*.key
+*.pem
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Solidity
+artifacts/
+cache/
+typechain/
+
+# OS
+.DS_Store
+Thumbs.db
+

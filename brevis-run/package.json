@@ -1,0 +1,14 @@
+{
+  "name": "brevis-runner",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "run": "node brevis-run.js"
+  },
+  "dependencies": {
+    "ethers": "^6.11.1",
+    "node-fetch": "^3.3.2"
+  }
+}
+
